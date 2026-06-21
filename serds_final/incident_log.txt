@@ -1,0 +1,3 @@
+[2026-06-13 19:54:04] INC-1781369644035 | CALL | MEDICAL | CRITICAL | Bole Medhanialem, near church, Bole
+[2026-06-13 19:54:46] INC-1781369686015 | SILENT | MEDICAL | HIGH | Bole area, Bole
+[2026-06-13 20:12:19] INC-1781370739346 | CALL | ACCIDENT  | HIGH | bole in front of  friendship mall, Bole
